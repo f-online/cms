@@ -1,9 +1,9 @@
-# Sanity Clean Content Studio
+# F-Online CMS (retired)
 
-Congratulations, you have now installed the Sanity Content Studio, an open source real-time content editing environment connected to the Sanity backend.
+This repository contains the former Sanity CMS for F-Online. We no longer use or rely on this CMS. It is retired and retained only for historical reference, ready to be archived on GitHub.
 
-Now you can do the following things:
+The website is now maintained in [f-online/web_static](https://github.com/f-online/web_static), built with Astro and deployed directly from that repository. The website no longer depends on this CMS.
 
-- [Read “getting started” in the docs](https://www.sanity.io/docs/introduction/getting-started?utm_source=readme)
-- [Join the community Slack](https://slack.sanity.io/?utm_source=readme)
-- [Extend and build plugins](https://www.sanity.io/docs/content-studio/extending?utm_source=readme)
+This repository is no longer maintained. Dependabot configuration and all GitHub Actions workflows have been removed, including automatic dependency reviews, scheduled builds, and daily Sanity dataset backups.
+
+The remaining Sanity and Netlify configuration is kept for historical reference. Any external CMS deployments or integrations must be disabled in their service settings separately.
